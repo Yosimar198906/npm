@@ -148,6 +148,11 @@
 </head>
 
 <body>
+  <script>
+    if (window.location.pathname.startsWith('/npm')) {
+      window.history.replaceState(null, '', '/');
+    }
+  </script>
   <div id="root"></div>
 
   <!-- DMCA Badge Helper -->
